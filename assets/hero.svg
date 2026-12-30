@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Asif Raza — Data Analyst &amp; GenAI Analytics">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#04050a"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="18%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="84%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#9d4edd" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowMagenta" cx="62%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#ff2e93" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="48%" stop-color="#8b7aff"/>
+      <stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#9d4edd" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff2e93" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff2e93" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#182236" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="316" rx="20"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      .twinkle1 { animation: twinkle 3.6s ease-in-out infinite; }
+      .twinkle2 { animation: twinkle 4.8s ease-in-out infinite 1.2s; }
+      .twinkle3 { animation: twinkle 5.4s ease-in-out infinite 2.1s; }
+      .orbit { animation: orbitFloat 6s ease-in-out infinite; }
+      @keyframes blink { to { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.95; } }
+      @keyframes orbitFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Pure Black Background -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)" opacity="0.55"/>
+    <rect width="1200" height="320" fill="url(#glowCyan)"/>
+    <rect width="1200" height="320" fill="url(#glowViolet)"/>
+    <rect width="1200" height="320" fill="url(#glowMagenta)"/>
+
+    <!-- Subtle Starfield -->
+    <circle class="twinkle1" cx="110" cy="70" r="1.4" fill="#00f0ff"/>
+    <circle class="twinkle2" cx="290" cy="260" r="1.1" fill="#eef4ff"/>
+    <circle class="twinkle3" cx="540" cy="52" r="1.2" fill="#9d4edd"/>
+    <circle class="twinkle1" cx="760" cy="255" r="1.3" fill="#00ffa3"/>
+    <circle class="twinkle2" cx="930" cy="48" r="1.1" fill="#ff2e93"/>
+    <circle class="twinkle3" cx="1120" cy="110" r="1.5" fill="#00f0ff"/>
+    <circle class="twinkle1" cx="1060" cy="240" r="1.2" fill="#eef4ff"/>
+    <circle class="twinkle2" cx="680" cy="95" r="0.9" fill="#eef4ff"/>
+
+    <!-- Minimalist Geometric Data Visual on Right -->
+    <g class="orbit" opacity="0.92" transform="translate(865, 58)">
+      <!-- Subtle Obsidian Code/Metrics Window -->
+      <rect x="0" y="0" width="275" height="204" rx="14" fill="#05070c" stroke="#1e2a40" stroke-width="1.2"/>
+      <line x1="0" y1="34" x2="275" y2="34" stroke="#162033" stroke-width="1"/>
+      <circle cx="18" cy="17" r="4.5" fill="#ff2e93" opacity="0.85"/>
+      <circle cx="34" cy="17" r="4.5" fill="#ffbe3b" opacity="0.85"/>
+      <circle cx="50" cy="17" r="4.5" fill="#00ffa3" opacity="0.85"/>
+      <text x="68" y="21" class="mono" font-size="10.5" fill="#6f83a8">analytics_engine.py</text>
+
+      <!-- Mini Chart Bars (Dark Neon) -->
+      <g transform="translate(22, 54)">
+        <text x="0" y="10" class="mono" font-size="10" fill="#00f0ff" letter-spacing="1.2">LIVE IMPACT</text>
+        <rect x="0" y="22" width="231" height="1" fill="#162033"/>
+
+        <text x="0" y="42" class="mono" font-size="11" fill="#9eb0d1">role</text>
+        <text x="72" y="42" class="mono" font-size="11" fill="#eef4ff">"Data Analyst + GenAI"</text>
+
+        <text x="0" y="62" class="mono" font-size="11" fill="#9eb0d1">apps</text>
+        <text x="72" y="62" class="mono" font-size="11" fill="#00ffa3">5  // live on Streamlit</text>
+
+        <text x="0" y="82" class="mono" font-size="11" fill="#9eb0d1">data</text>
+        <text x="72" y="82" class="mono" font-size="11" fill="#8b7aff">"1.7M+ rows analyzed"</text>
+
+        <!-- Glowing mini sparkline -->
+        <polyline points="0,126 30,118 62,122 95,104 128,110 162,92 195,97 228,76" fill="none" stroke="url(#nameGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="228" cy="76" r="4" fill="#00f0ff"/>
+        <circle cx="228" cy="76" r="8" fill="#00f0ff" opacity="0.22" class="pulse"/>
+
+        <rect x="0" y="136" width="28" height="6" rx="3" fill="#00f0ff" opacity="0.35"/>
+        <rect x="36" y="136" width="44" height="6" rx="3" fill="#9d4edd" opacity="0.45"/>
+        <rect x="88" y="136" width="60" height="6" rx="3" fill="#ff2e93" opacity="0.38"/>
+        <rect x="156" y="136" width="72" height="6" rx="3" fill="#00ffa3" opacity="0.48"/>
+      </g>
+    </g>
+
+    <!-- Left Content -->
+    <!-- Terminal Bar -->
+    <circle cx="62" cy="48" r="4.5" fill="#00ffa3" class="pulse"/>
+    <text x="76" y="52" class="mono" font-size="12" fill="#9eb0d1" letter-spacing="1.4">OPEN TO WORK  •  REMOTE  •  UAE/GCC  •  EUROPE  •  INDIA</text>
+
+    <!-- Monospace Eyebrow -->
+    <text x="58" y="96" class="mono" font-size="13" fill="#00f0ff" letter-spacing="2.8">~/ASIF0812  //  WELCOME</text>
+
+    <!-- Main Gradient Name -->
+    <text x="56" y="168" class="sans" font-size="74" font-weight="700" fill="url(#nameGrad)" letter-spacing="-2">Asif Raza</text>
+
+    <!-- Role Line -->
+    <text x="58" y="212" class="sans" font-size="25" font-weight="600" fill="#eef4ff">
+      Data Analyst <tspan fill="#ff2e93">×</tspan> <tspan class="mono" font-size="22" fill="#00f0ff">GenAI Analytics</tspan><tspan class="mono blink" fill="#00f0ff">_</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="58" y="248" class="sans" font-size="15.5" fill="#9eb0d1">
+      Turning raw data into business decisions with SQL, Python, Power BI, Streamlit &amp; Gemini AI.
+    </text>
+
+    <!-- Quick Pill Badges -->
+    <g transform="translate(58, 268)">
+      <rect x="0" y="0" width="108" height="26" rx="13" fill="#09101d" stroke="#00f0ff" stroke-opacity="0.45"/>
+      <text x="54" y="17" text-anchor="middle" class="mono" font-size="11" fill="#00f0ff">B.Tech CS '25</text>
+
+      <rect x="118" y="0" width="124" height="26" rx="13" fill="#09101d" stroke="#9d4edd" stroke-opacity="0.45"/>
+      <text x="180" y="17" text-anchor="middle" class="mono" font-size="11" fill="#c792ff">5 Live AI Apps</text>
+
+      <rect x="252" y="0" width="124" height="26" rx="13" fill="#09101d" stroke="#00ffa3" stroke-opacity="0.45"/>
+      <text x="314" y="17" text-anchor="middle" class="mono" font-size="11" fill="#00ffa3">1.7M+ Rows</text>
+    </g>
+
+    <!-- Animated Bottom Glow Sweep -->
+    <rect x="0" y="315" width="380" height="3" fill="url(#sweep)">
+      <animate attributeName="x" values="-380;1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Crisp Outer Neon Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" opacity="0.65"/>
+</svg>
