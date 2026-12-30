@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="106" viewBox="0 0 1200 106" role="img" aria-label="Asif Raza footer">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#9d4edd"/>
+      <stop offset="100%" stop-color="#ff2e93"/>
+    </linearGradient>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="50%" stop-color="#05060c"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1200" height="106" rx="16" fill="url(#fBg)" stroke="#182236" stroke-width="1.2"/>
+  <rect x="0" y="0" width="1200" height="2" rx="1" fill="url(#fGrad)" opacity="0.8"/>
+  <text x="600" y="47" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#eef4ff">
+    Hiring a <tspan fill="url(#fGrad)">Data Analyst</tspan> who ships real apps? Let&apos;s talk.
+  </text>
+  <text x="600" y="75" text-anchor="middle" class="mono" font-size="12" fill="#7c8fb2" letter-spacing="1">
+    REMOTE  •  UAE / GCC  •  EUROPE  •  INDIA  •  READY TO RELOCATE  •  © 2026 ASIF RAZA
+  </text>
+</svg>
